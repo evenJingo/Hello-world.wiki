@@ -1,2 +1,2 @@
-![](https://i.ytimg.com/vi/AfaH0Yf773Q/maxresdefault.jpg)
+![](https://assets.mubicdn.net/images/film/612/image-w448.jpg)
 
